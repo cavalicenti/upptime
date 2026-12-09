@@ -12,7 +12,7 @@
     "uptimeYear": "98.38%",
     "time": 4155,
     "timeDay": 740,
-    "timeWeek": 1711,
+    "timeWeek": 1810,
     "timeMonth": 1719,
     "timeYear": 4154,
     "dailyMinutesDown": {
@@ -76,7 +76,7 @@
     "uptimeYear": "98.47%",
     "time": 882,
     "timeDay": 631,
-    "timeWeek": 665,
+    "timeWeek": 613,
     "timeMonth": 605,
     "timeYear": 875,
     "dailyMinutesDown": {
@@ -140,7 +140,7 @@
     "uptimeYear": "98.28%",
     "time": 3752,
     "timeDay": 997,
-    "timeWeek": 979,
+    "timeWeek": 985,
     "timeMonth": 940,
     "timeYear": 3720,
     "dailyMinutesDown": {
@@ -211,7 +211,7 @@
     "uptimeYear": "98.36%",
     "time": 1186,
     "timeDay": 1138,
-    "timeWeek": 1447,
+    "timeWeek": 1324,
     "timeMonth": 1559,
     "timeYear": 1180,
     "dailyMinutesDown": {
@@ -283,7 +283,7 @@
     "uptimeYear": "97.76%",
     "time": 2784,
     "timeDay": 2673,
-    "timeWeek": 3746,
+    "timeWeek": 3086,
     "timeMonth": 2917,
     "timeYear": 2769,
     "dailyMinutesDown": {
@@ -366,7 +366,7 @@
     "uptimeYear": "96.46%",
     "time": 1607,
     "timeDay": 978,
-    "timeWeek": 1131,
+    "timeWeek": 1166,
     "timeMonth": 1210,
     "timeYear": 1666,
     "dailyMinutesDown": {
@@ -418,7 +418,7 @@
     "uptimeYear": "97.39%",
     "time": 3656,
     "timeDay": 3637,
-    "timeWeek": 3502,
+    "timeWeek": 3552,
     "timeMonth": 4905,
     "timeYear": 3985,
     "dailyMinutesDown": {
@@ -472,11 +472,11 @@
     "uptimeYear": "0.00%",
     "time": 1070,
     "timeDay": 0,
-    "timeWeek": 1372,
+    "timeWeek": 1378,
     "timeMonth": 1319,
     "timeYear": 1072,
     "dailyMinutesDown": {
-      "2026-12-09": 601,
+      "2026-12-09": 1082,
       "2026-12-08": 1440,
       "2026-12-07": 1440,
       "2026-12-06": 1440,
@@ -848,17 +848,17 @@
     "url": "http://proveedores.albanesi.com.ar",
     "icon": "https://icons.duckduckgo.com/ip3/proveedores.albanesi.com.ar.ico",
     "slug": "37-albanesi-frontend",
-    "status": "down",
-    "uptime": "92.94%",
-    "uptimeDay": "36.14%",
-    "uptimeWeek": "35.88%",
-    "uptimeMonth": "30.16%",
-    "uptimeYear": "71.88%",
-    "time": 618,
-    "timeDay": 948,
-    "timeWeek": 1118,
-    "timeMonth": 1006,
-    "timeYear": 791,
+    "status": "up",
+    "uptime": "92.92%",
+    "uptimeDay": "36.24%",
+    "uptimeWeek": "35.35%",
+    "uptimeMonth": "30.17%",
+    "uptimeYear": "71.78%",
+    "time": 619,
+    "timeDay": 1018,
+    "timeWeek": 1100,
+    "timeMonth": 1010,
+    "timeYear": 792,
     "dailyMinutesDown": {
       "2026-07-20": 777,
       "2026-07-19": 1440,
@@ -1004,7 +1004,7 @@
       "2026-12-07": 1440,
       "2026-12-06": 1440,
       "2026-12-05": 1440,
-      "2026-12-09": 332
+      "2026-12-09": 811
     }
   }
 ]
