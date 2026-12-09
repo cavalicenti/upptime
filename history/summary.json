@@ -13,7 +13,7 @@
     "time": 4158,
     "timeDay": 3763,
     "timeWeek": 1850,
-    "timeMonth": 1739,
+    "timeMonth": 1753,
     "timeYear": 4157,
     "dailyMinutesDown": {
       "2026-08-01": 348,
@@ -77,7 +77,7 @@
     "time": 886,
     "timeDay": 720,
     "timeWeek": 670,
-    "timeMonth": 597,
+    "timeMonth": 604,
     "timeYear": 876,
     "dailyMinutesDown": {
       "2026-08-01": 334,
@@ -141,7 +141,7 @@
     "time": 3754,
     "timeDay": 1232,
     "timeWeek": 977,
-    "timeMonth": 928,
+    "timeMonth": 938,
     "timeYear": 3723,
     "dailyMinutesDown": {
       "2026-07-25": 39,
@@ -212,8 +212,8 @@
     "time": 1186,
     "timeDay": 1380,
     "timeWeek": 1491,
-    "timeMonth": 1566,
-    "timeYear": 1179,
+    "timeMonth": 1573,
+    "timeYear": 1180,
     "dailyMinutesDown": {
       "2026-07-24": 48,
       "2026-07-25": 34,
@@ -284,8 +284,8 @@
     "time": 2785,
     "timeDay": 3703,
     "timeWeek": 3899,
-    "timeMonth": 2932,
-    "timeYear": 2770,
+    "timeMonth": 2925,
+    "timeYear": 2769,
     "dailyMinutesDown": {
       "2026-06-28": 316,
       "2026-06-29": 277,
@@ -367,8 +367,8 @@
     "time": 1607,
     "timeDay": 1328,
     "timeWeek": 1153,
-    "timeMonth": 1207,
-    "timeYear": 1666,
+    "timeMonth": 1218,
+    "timeYear": 1668,
     "dailyMinutesDown": {
       "2025-12-31": 39,
       "2026-01-03": 81,
@@ -419,8 +419,8 @@
     "time": 3653,
     "timeDay": 3064,
     "timeWeek": 3483,
-    "timeMonth": 4964,
-    "timeYear": 3980,
+    "timeMonth": 4945,
+    "timeYear": 3985,
     "dailyMinutesDown": {
       "2025-12-31": 39,
       "2026-01-03": 81,
@@ -474,9 +474,10 @@
     "timeDay": 0,
     "timeWeek": 1372,
     "timeMonth": 1319,
-    "timeYear": 1071,
+    "timeYear": 1072,
     "dailyMinutesDown": {
-      "2026-12-08": 1190,
+      "2026-12-09": 271,
+      "2026-12-08": 1440,
       "2026-12-07": 1440,
       "2026-12-06": 1440,
       "2026-12-05": 1440,
@@ -839,8 +840,7 @@
       "2025-12-13": 1440,
       "2025-12-12": 1440,
       "2025-12-11": 1440,
-      "2025-12-10": 1440,
-      "2025-12-09": 1440
+      "2025-12-10": 1440
     }
   },
   {
@@ -848,22 +848,22 @@
     "url": "http://proveedores.albanesi.com.ar",
     "icon": "https://icons.duckduckgo.com/ip3/proveedores.albanesi.com.ar.ico",
     "slug": "37-albanesi-frontend",
-    "status": "up",
-    "uptime": "92.92%",
-    "uptimeDay": "0.08%",
-    "uptimeWeek": "39.18%",
-    "uptimeMonth": "28.98%",
-    "uptimeYear": "71.81%",
-    "time": 616,
+    "status": "down",
+    "uptime": "92.96%",
+    "uptimeDay": "36.14%",
+    "uptimeWeek": "39.16%",
+    "uptimeMonth": "30.16%",
+    "uptimeYear": "71.94%",
+    "time": 617,
     "timeDay": 948,
     "timeWeek": 1118,
     "timeMonth": 1006,
-    "timeYear": 789,
+    "timeYear": 791,
     "dailyMinutesDown": {
-      "2026-07-17": 801,
       "2026-07-20": 777,
       "2026-07-19": 1440,
       "2026-07-18": 1440,
+      "2026-07-17": 101,
       "2026-07-21": 731,
       "2026-07-22": 791,
       "2026-07-23": 758,
@@ -1003,7 +1003,8 @@
       "2026-12-08": 1189,
       "2026-12-07": 1440,
       "2026-12-06": 1440,
-      "2026-12-05": 1440
+      "2026-12-05": 1440,
+      "2026-12-09": 1
     }
   }
 ]
