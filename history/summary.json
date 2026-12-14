@@ -14,7 +14,7 @@
     "timeDay": 710,
     "timeWeek": 1172,
     "timeMonth": 1470,
-    "timeYear": 4136,
+    "timeYear": 4135,
     "dailyMinutesDown": {
       "2026-08-01": 200,
       "2026-08-02": 157,
@@ -144,7 +144,7 @@
     "timeDay": 547,
     "timeWeek": 849,
     "timeMonth": 910,
-    "timeYear": 3711,
+    "timeYear": 3710,
     "dailyMinutesDown": {
       "2026-07-26": 273,
       "2026-07-27": 813,
@@ -287,7 +287,7 @@
     "timeDay": 3478,
     "timeWeek": 3311,
     "timeMonth": 3079,
-    "timeYear": 2766,
+    "timeYear": 2765,
     "dailyMinutesDown": {
       "2026-06-28": 64,
       "2026-06-29": 277,
@@ -365,7 +365,7 @@
     "uptime": "98.51%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "89.14%",
+    "uptimeMonth": "89.44%",
     "uptimeYear": "96.46%",
     "time": 1605,
     "timeDay": 1005,
@@ -479,7 +479,7 @@
     "timeMonth": 1259,
     "timeYear": 1071,
     "dailyMinutesDown": {
-      "2026-12-14": 634,
+      "2026-12-14": 768,
       "2026-12-13": 1440,
       "2026-12-12": 1440,
       "2026-12-11": 1440,
@@ -852,11 +852,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/proveedores.albanesi.com.ar.ico",
     "slug": "37-albanesi-frontend",
     "status": "down",
-    "uptime": "93.01%",
+    "uptime": "93.00%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "33.27%",
     "uptimeMonth": "30.91%",
-    "uptimeYear": "72.02%",
+    "uptimeYear": "72.00%",
     "time": 626,
     "timeDay": 0,
     "timeWeek": 1011,
@@ -1005,7 +1005,7 @@
       "2026-12-09": 811,
       "2026-12-10": 205,
       "2026-12-11": 678,
-      "2026-12-14": 634,
+      "2026-12-14": 768,
       "2026-12-13": 1440,
       "2026-12-12": 963
     }
